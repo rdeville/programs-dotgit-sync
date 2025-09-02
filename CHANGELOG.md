@@ -1,6 +1,21 @@
 <!-- markdownlint-disable-file -->
 # CHANGELOG
 
+## v0.8.3 (2025-09-02)
+
+### 🩹 Patch
+
+  * ⚡️(utils): Add support for yamlignore filetypes and fix tests (!39) by Romain Deville ([`338dc70`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/338dc700b5ff889ec0cada94a9cf0e8880a6676a))
+  * ⚡️(utils): Add .yamlignore to GITIGNORE filetype by Romain Deville ([`7bef486`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/7bef486171a2a91da145026e6a1bc333b5484559)) 🔏
+  * ⚡️(utils): Add .yamllint to YAML filetype supported by Romain Deville ([`3f385d8`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/3f385d8d51ba51b80dccc951aa9ef816748ae98f)) 🔏
+  * ⬆️(devbox): Upgrade devbox.lock by Romain Deville ([`e503163`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/e503163d410cedec5302746e319f7264d7bb136b)) 🔏
+  * 🐛(devbox): Add devbox init_hook by Romain Deville ([`6cb7409`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/6cb7409afd1d57ba2d55031d638f9056af1485e5)) 🔏
+  * 🐛(devbox): Fix devbox init_hook by Romain Deville ([`9ff4629`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/9ff4629c728972c7c4fc4e516e191cd28affacbe)) 🔏
+
+### 🔊 Others
+
+  * ✅(tests): Fix tests with new filetype .yamllint and .yamlignore by Romain Deville ([`d65034e`](https://framagit.org/rdeville-public/programs/dotgit-sync/-/commit/d65034e6349551e5bb3b188c6860aad6e98abeaa)) 🔏
+
 ## v0.8.2 (2025-02-08)
 
 ### 🩹 Patch
