@@ -39,10 +39,20 @@
 Repository helping to manage dotfile for across git repos in an unified ways.
 
 ---
+
+# ARCHIVE NOTICE
+
+**Since I've migrated to [copier][copier], I've stop developing this similar
+programs [dotgit-sync][dotgit-sync]**.
+
+[dotgit-sync]: https://framagit.org/rdeville-public/programs/dotgit-sync
+[copier]: https://github.com/copier-org/copier
+
+---
 <!-- BEGIN DOTGIT-SYNC BLOCK EXCLUDED CUSTOM_README -->
 <center>
 
-## ⚠️ Currently under alpha stage
+## ⚠️ Currently under alpha stage (ABANDONED)
 
 **The repo is currently still in alpha stage.**
 
